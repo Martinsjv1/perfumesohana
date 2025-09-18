@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Perfumes - Isabella</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+
+        .header {
+            background: linear-gradient(to right, #1f1f1f, #2a2a2a);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid #333;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        .contact {
+            margin-top: 10px;
+            font-size: 1em;
+            color: #b0b0b0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #00bcd4;
+            margin-bottom: 30px;
+            font-size: 2em;
+            font-weight: 700;
+            position: relative;
+            padding-top: 20px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #00bcd4;
+            border-radius: 5px;
+        }
+
+        .perfume-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .perfume-card {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+            overflow: hidden;
+            text-align: center;
+            padding: 25px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .perfume-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+        }
+
+        .perfume-card h3 {
+            margin: 0 0 5px;
+            color: #fff;
+            font-size: 1.5em;
+        }
+
+        .perfume-card .brand {
+            font-style: italic;
+            color: #999;
+            margin-bottom: 0;
+        }
+
+        .perfume-details {
+            display: none;
+            margin-top: 20px;
+            text-align: left;
+            border-top: 1px dashed #444;
+            padding-top: 20px;
+        }
+
+        .perfume-details.show {
+            display: block;
+        }
+
+        .notes p, .price p {
+            margin: 5px 0;
+            line-height: 1.6;
+        }
+
+        .notes strong, .price strong {
+            color: #00bcd4;
+        }
+
+        .availability {
+            color: #ff6347;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Catálogo de Perfumes</h1>
+        <p class="contact">Isabella - (62) 98455-8085</p>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">Perfumes Femininos Comuns</h2>
+        <div class="perfume-grid">
+            
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>212 VIP ROSÉ</h3>
+                <p class="brand">Carolina Herrera</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Champanhe rosé e pimenta rosa [cite: 21]</p>
+                        [cite_start]<p><strong>Coração:</strong> Flor de pêssego e rosa [cite: 21]</p>
+                        [cite_start]<p><strong>Base:</strong> Almíscar branco e notas amadeiradas [cite: 21]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$100 [cite: 22]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$170 [cite: 22]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 23]</p>
+                </div>
+            </div>
+            
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>GOOD GIRL</h3>
+                <p class="brand">Carolina Herrera</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Amêndoa, café, bergamota e limão [cite: 31]</p>
+                        [cite_start]<p><strong>Coração:</strong> Tuberosa, jasmin sambac, flor de laranjeira, rosa búlgara e raíz de Orris [cite: 31]</p>
+                        [cite_start]<p><strong>Base:</strong> Fava tonka, cacau, baunilha, pralinê, sândalo, almíscar, âmbar, madeira cashmere, patchouli, canela e cedro [cite: 31]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$100 [cite: 32]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$170 [cite: 32]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 33]</p>
+                </div>
+            </div>
+
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>EUPHORIA</h3>
+                <p class="brand">Calvin Klein</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Romã, caqui e acorde verde [cite: 35]</p>
+                        [cite_start]<p><strong>Coração:</strong> Orquídea negra, lótus e champaca [cite: 37]</p>
+                        [cite_start]<p><strong>Base:</strong> Mogno, âmbar, violeta negra e chantilly [cite: 37]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$100 [cite: 36]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$170 [cite: 36]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 38]</p>
+                </div>
+            </div>
+
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>COCO MADEMOISELLE</h3>
+                <p class="brand">Chanel</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Laranja, mandarina, bergamota e flor de laranjeira [cite: 44]</p>
+                        [cite_start]<p><strong>Coração:</strong> Rosa turca, jasmin, mimosa e ylang ylang [cite: 45]</p>
+                        [cite_start]<p><strong>Base:</strong> Patchouli, almíscar branco, baunilha, vetiver, fava tonka e opoponax [cite: 46]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$100 [cite: 47]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$170 [cite: 47]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 48]</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <h2 class="section-title">Perfumes Femininos Nicho</h2>
+        <div class="perfume-grid">
+            
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>PARADOX</h3>
+                <p class="brand">Prada</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Pera, tangerina e bergamota [cite: 188]</p>
+                        [cite_start]<p><strong>Coração:</strong> Flor de laranjeira, essência de néroli, néroli e jasmin sambac [cite: 189]</p>
+                        [cite_start]<p><strong>Base:</strong> Baunilha de bourbon, âmbar, almíscar branco e benjoim [cite: 190]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$130 [cite: 191]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$190 [cite: 191]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 192]</p>
+                </div>
+            </div>
+
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>DELINA</h3>
+                <p class="brand">Parfums de Marly</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Lichía, ruibarbo, bergamota e noz moscada [cite: 212]</p>
+                        [cite_start]<p><strong>Coração:</strong> Rosa turca, peônia, almíscar, petalia, baunilha [cite: 213]</p>
+                        [cite_start]<p><strong>Base:</strong> Cashmeran, incenso, cedro, vetiver do haiti [cite: 214]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$130 [cite: 215]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$190 [cite: 216]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 217]</p>
+                </div>
+            </div>
+
+            <div class="perfume-card" onclick="toggleDetails(this)">
+                <h3>DYLAN TURQUOISE</h3>
+                <p class="brand">Versace</p>
+                <div class="perfume-details">
+                    <div class="notes">
+                        [cite_start]<p><strong>Topo:</strong> Limão, mandarina e pimenta rosa [cite: 239]</p>
+                        [cite_start]<p><strong>Coração:</strong> Goiaba, frésia, cassis e jasmin [cite: 241]</p>
+                        [cite_start]<p><strong>Base:</strong> Almíscar, clearwood e cedro [cite: 241]</p>
+                    </div>
+                    <div class="price">
+                        [cite_start]<p><strong>50ml:</strong> R$130 [cite: 240]</p>
+                        [cite_start]<p><strong>100ml:</strong> R$190 [cite: 242]</p>
+                    </div>
+                    [cite_start]<p class="availability">*Consultar disponibilidade [cite: 243]</p>
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <script>
+        function toggleDetails(card) {
+            const details = card.querySelector('.perfume-details');
+            details.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
